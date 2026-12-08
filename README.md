@@ -14,6 +14,7 @@ Módulos incluidos:
 |---|---|---|---|
 | `team_search` | ¿busca compañeros para jugar a Brawl Stars? | `looking` | `not_looking` |
 | `participation` | ¿quiere participar en un minijuego/torneo? | `joining` | `not_joining` |
+| `voice_call` | ¿quiere jugar en llamada de voz? | `wants_call` | `not_wants_call` |
 
 | Mensaje | `team_search` | `participation` |
 |---|---|---|
@@ -54,6 +55,7 @@ Módulos incluidos:
 train.py                      entrena, evalúa y exporta un modelo por cada dataset de data/
 data/team_search.csv          ejemplos etiquetados de team_search (text, label, group)
 data/participation.csv        ejemplos etiquetados de participation
+data/voice_call.csv           ejemplos etiquetados de voice_call (text, label, group)
 model/<modulo>.json           modelo entrenado + sus métricas (lo que usa el detector)
 typescript/detector.ts        inferencia + DetectorSet, para copiar a tu proyecto
 typescript/playground.ts      menú para probar frases (etiqueta, %, umbral, tiempo)

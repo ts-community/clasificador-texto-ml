@@ -1,0 +1,834 @@
+text,label,group
+alguien para llamada?,wants_call,pos-llamada_pregunta
+alguien para llamada ya 😴,wants_call,pos-llamada_pregunta
+alguien para llamada,wants_call,pos-llamada_pregunta
+alguieen para llamada,wants_call,pos-llamada_pregunta
+alguien para una llamada porfa,wants_call,pos-llamada_pregunta
+alguien para una llamada porfa 🎮,wants_call,pos-llamada_pregunta
+alguien para una llamada,wants_call,pos-llamada_pregunta
+alguien para una lamada,wants_call,pos-llamada_pregunta
+quien para llamada 🎮,wants_call,pos-llamada_pregunta
+quien para llamada 👍,wants_call,pos-llamada_pregunta
+quien para llamada ya,wants_call,pos-llamada_pregunta
+quien para llamda,wants_call,pos-llamada_pregunta
+nadie para llamada ahora 😴,wants_call,pos-llamada_pregunta
+nadie para llamada porfa,wants_call,pos-llamada_pregunta
+nadie para llamada porfa 😅,wants_call,pos-llamada_pregunta
+nadie para llamda,wants_call,pos-llamada_pregunta
+alguien de llamada,wants_call,pos-llamada_pregunta
+alguien de llamada porfa,wants_call,pos-llamada_pregunta
+alguien de llamada? 💬,wants_call,pos-llamada_pregunta
+laguien de llamada,wants_call,pos-llamada_pregunta
+alguien a llamada 😅,wants_call,pos-llamada_pregunta
+alguien a llamada? 👍,wants_call,pos-llamada_pregunta
+alguien a llamada va 😴,wants_call,pos-llamada_pregunta
+alguien a llamada,wants_call,pos-llamada_pregunta
+hacemos llamada porfa 😅,wants_call,pos-hacemos_llamada
+hacemos llamada ahora 🎮,wants_call,pos-hacemos_llamada
+hacemos llamada?,wants_call,pos-hacemos_llamada
+hacemos llamdaa,wants_call,pos-hacemos_llamada
+hacemos una llamada 😅,wants_call,pos-hacemos_llamada
+hacemos una llamada 🔥,wants_call,pos-hacemos_llamada
+hacemos una llamada ahora 👍,wants_call,pos-hacemos_llamada
+hacemos una lamada,wants_call,pos-hacemos_llamada
+montamos llamada ya 😅,wants_call,pos-hacemos_llamada
+montamos llamada ya 🔊,wants_call,pos-hacemos_llamada
+montamos llamada? 🎮,wants_call,pos-hacemos_llamada
+montamos llamdaa,wants_call,pos-hacemos_llamada
+armamos llamada va 🎮,wants_call,pos-hacemos_llamada
+armamos llamada 😅,wants_call,pos-hacemos_llamada
+armamos llamada? 👍,wants_call,pos-hacemos_llamada
+armamos lamada,wants_call,pos-hacemos_llamada
+hacemos llamada para jugar ahora 🔥,wants_call,pos-hacemos_llamada
+hacemos llamada para jugar? 😅,wants_call,pos-hacemos_llamada
+hacemos llamada para jugar,wants_call,pos-hacemos_llamada
+hacemos llamada para juggar,wants_call,pos-hacemos_llamada
+entramos a llamada va 🔊,wants_call,pos-entramos_llamada
+entramos a llamada 🔥,wants_call,pos-entramos_llamada
+entramos a llamada ya,wants_call,pos-entramos_llamada
+entramos a llamdaa,wants_call,pos-entramos_llamada
+entramos a la llamada porfa 🔊,wants_call,pos-entramos_llamada
+entramos a la llamada? 🎉,wants_call,pos-entramos_llamada
+entramos a la llamada? 😅,wants_call,pos-entramos_llamada
+entramos a la llamdaa,wants_call,pos-entramos_llamada
+nos metemos a llamada va 🔥,wants_call,pos-entramos_llamada
+nos metemos a llamada,wants_call,pos-entramos_llamada
+nos metemos a llamada? 🔥,wants_call,pos-entramos_llamada
+nos metemos a llamda,wants_call,pos-entramos_llamada
+vamos a llamada ahora 🎉,wants_call,pos-entramos_llamada
+vamos a llamada? 😴,wants_call,pos-entramos_llamada
+vamos a llamada porfa 😴,wants_call,pos-entramos_llamada
+vamos a lamada,wants_call,pos-entramos_llamada
+entramos al voice ahora 💬,wants_call,pos-entramos_llamada
+entramos al voice ahora 🔊,wants_call,pos-entramos_llamada
+entramos al voice 🔥,wants_call,pos-entramos_llamada
+jugamos en llamada?,wants_call,pos-jugamos_llamada
+jugamos en llamada porfa,wants_call,pos-jugamos_llamada
+jugamos en llamada ya,wants_call,pos-jugamos_llamada
+jugamos en lamada,wants_call,pos-jugamos_llamada
+jugamos con llamada 🎉,wants_call,pos-jugamos_llamada
+jugamos con llamada 💬,wants_call,pos-jugamos_llamada
+jugamos con llamada ya 🔥,wants_call,pos-jugamos_llamada
+jugamos con llamda,wants_call,pos-jugamos_llamada
+jugamos con voz ya 💬,wants_call,pos-jugamos_llamada
+jugamos con voz porfa 🎧,wants_call,pos-jugamos_llamada
+jugamos con voz 💬,wants_call,pos-jugamos_llamada
+jugamos con vooz,wants_call,pos-jugamos_llamada
+jugamos hablando? 😴,wants_call,pos-jugamos_llamada
+jugamos hablando ya 🎮,wants_call,pos-jugamos_llamada
+jugamos hablando,wants_call,pos-jugamos_llamada
+jugamos en llamada ranked,wants_call,pos-jugamos_llamada
+jugamos en llamada ranked 😴,wants_call,pos-jugamos_llamada
+jugamos en llamada rankd,wants_call,pos-jugamos_llamada
+alguien con micro? 🎧,wants_call,pos-micro
+alguien con micro,wants_call,pos-micro
+alguien con micro ya 👍,wants_call,pos-micro
+alguien con miicro,wants_call,pos-micro
+quien tiene micro porfa 🔊,wants_call,pos-micro
+quien tiene micro 🎉,wants_call,pos-micro
+quien tiene micro va 👍,wants_call,pos-micro
+quien tiene microo,wants_call,pos-micro
+con micro va 😴,wants_call,pos-micro
+con micro va 👍,wants_call,pos-micro
+con micro ya 💬,wants_call,pos-micro
+con microo,wants_call,pos-micro
+alguien con micro y voz 🔥,wants_call,pos-micro
+alguien con micro y voz ahora 💬,wants_call,pos-micro
+alguien con micro y voz 🎮,wants_call,pos-micro
+alguien con micro y voz,wants_call,pos-micro
+con micro para jugar ya,wants_call,pos-micro
+con micro para jugar 🔊,wants_call,pos-micro
+con micro para jugar porfa,wants_call,pos-micro
+con mciro para jugar,wants_call,pos-micro
+alguien para voz porfa,wants_call,pos-voz
+alguien para voz? 😅,wants_call,pos-voz
+alguien para voz,wants_call,pos-voz
+alguien de voz va 🎮,wants_call,pos-voz
+alguien de voz porfa 💬,wants_call,pos-voz
+alguien de voz 😴,wants_call,pos-voz
+alguien de vooz,wants_call,pos-voz
+jugamos por voz porfa 🔊,wants_call,pos-voz
+jugamos por voz ya,wants_call,pos-voz
+jugamos por voz 🔥,wants_call,pos-voz
+jugamos por vooz,wants_call,pos-voz
+con voz ya 🎧,wants_call,pos-voz
+con voz,wants_call,pos-voz
+con voz 🎉,wants_call,pos-voz
+con vooz,wants_call,pos-voz
+alguien para hablar por voz ya 🎉,wants_call,pos-voz
+alguien para hablar por voz 👍,wants_call,pos-voz
+alguien para hablar por voz 🎮,wants_call,pos-voz
+alguien para hablar por vooz,wants_call,pos-voz
+alguien para vc 🎉,wants_call,pos-vc
+alguien para vc porfa,wants_call,pos-vc
+alguien para vc va 👍,wants_call,pos-vc
+laguien para vc,wants_call,pos-vc
+vc va,wants_call,pos-vc
+vc ahora 🎧,wants_call,pos-vc
+vc porfa 🔊,wants_call,pos-vc
+entramos a vc 🔊,wants_call,pos-vc
+entramos a vc va 🎮,wants_call,pos-vc
+entramos a vc porfa 👍,wants_call,pos-vc
+quien para vc va 👍,wants_call,pos-vc
+quien para vc? 😴,wants_call,pos-vc
+quien para vc 😅,wants_call,pos-vc
+vamos a vc va 🎮,wants_call,pos-vc
+vamos a vc va 💬,wants_call,pos-vc
+hablamos mientras jugamos ahora 🎮,wants_call,pos-hablar_jugando
+hablamos mientras jugamos 👍,wants_call,pos-hablar_jugando
+hablamos mientras jugamos ya 🔊,wants_call,pos-hablar_jugando
+jugamos y hablamos ahora,wants_call,pos-hablar_jugando
+jugamos y hablamos 🎧,wants_call,pos-hablar_jugando
+jugamos y hablamos ya 🎧,wants_call,pos-hablar_jugando
+hablamos por llamada 🎉,wants_call,pos-hablar_jugando
+hablamos por llamada porfa 🔊,wants_call,pos-hablar_jugando
+hablamos por llamada ya 🎉,wants_call,pos-hablar_jugando
+hablamos por lamada,wants_call,pos-hablar_jugando
+jugamos hablando por voz 🎮,wants_call,pos-hablar_jugando
+jugamos hablando por voz ya 🎮,wants_call,pos-hablar_jugando
+jugamos hablando por vos,wants_call,pos-hablar_jugando
+hablamos jugando ya 😅,wants_call,pos-hablar_jugando
+hablamos jugando porfa,wants_call,pos-hablar_jugando
+hablamos jugando ya 😴,wants_call,pos-hablar_jugando
+llamada para ranked? 😴,wants_call,pos-llamada_ranked
+llamada para ranked 😴,wants_call,pos-llamada_ranked
+llamada para ranked 💬,wants_call,pos-llamada_ranked
+lamada para ranked,wants_call,pos-llamada_ranked
+alguien para ranked en llamada 💬,wants_call,pos-llamada_ranked
+alguien para ranked en llamada va 😴,wants_call,pos-llamada_ranked
+alguien para ranked en llamada?,wants_call,pos-llamada_ranked
+alguien para ranked en lamada,wants_call,pos-llamada_ranked
+ranked con llamada ya 💬,wants_call,pos-llamada_ranked
+ranked con llamada ahora,wants_call,pos-llamada_ranked
+rankd con llamada,wants_call,pos-llamada_ranked
+duo ranked en llamada,wants_call,pos-llamada_ranked
+duo ranked en llamada porfa 🔥,wants_call,pos-llamada_ranked
+duo ranked en llamada va 😴,wants_call,pos-llamada_ranked
+trio ranked en llamada ahora 🔊,wants_call,pos-llamada_ranked
+trio ranked en llamada 👍,wants_call,pos-llamada_ranked
+trio ranked en llamada porfa,wants_call,pos-llamada_ranked
+triio ranked en llamada,wants_call,pos-llamada_ranked
+duo con llamada va 🎉,wants_call,pos-llamada_duo
+duo con llamada ahora,wants_call,pos-llamada_duo
+duo con llamada porfa 🎉,wants_call,pos-llamada_duo
+duo con llamada,wants_call,pos-llamada_duo
+alguien para duo en llamada va 🎮,wants_call,pos-llamada_duo
+alguien para duo en llamada 🎧,wants_call,pos-llamada_duo
+alguieen para duo en llamada,wants_call,pos-llamada_duo
+duo con micro porfa 🎮,wants_call,pos-llamada_duo
+duo con micro va 😅,wants_call,pos-llamada_duo
+duo con micro? 🎧,wants_call,pos-llamada_duo
+duo con mciro,wants_call,pos-llamada_duo
+duo con voz 🎉,wants_call,pos-llamada_duo
+duo con voz? 🔥,wants_call,pos-llamada_duo
+duo con voz ahora 😅,wants_call,pos-llamada_duo
+duo con vos,wants_call,pos-llamada_duo
+busco duo con llamada porfa,wants_call,pos-llamada_duo
+busco duo con llamada porfa 👍,wants_call,pos-llamada_duo
+busco duo con llamada 🔥,wants_call,pos-llamada_duo
+busco duoo con llamada,wants_call,pos-llamada_duo
+trio con llamada va,wants_call,pos-llamada_trio
+trio con llamada,wants_call,pos-llamada_trio
+trio con llamada ya 😅,wants_call,pos-llamada_trio
+triio con llamada,wants_call,pos-llamada_trio
+alguien para trio con voz? 😴,wants_call,pos-llamada_trio
+alguien para trio con voz porfa 👍,wants_call,pos-llamada_trio
+alguien para trio con voz porfa 🔥,wants_call,pos-llamada_trio
+laguien para trio con voz,wants_call,pos-llamada_trio
+trio con micro 🎮,wants_call,pos-llamada_trio
+trio con micro 🎧,wants_call,pos-llamada_trio
+trio con micro,wants_call,pos-llamada_trio
+trio con miicro,wants_call,pos-llamada_trio
+trio en llamada,wants_call,pos-llamada_trio
+trio en llamada ya 🔊,wants_call,pos-llamada_trio
+trio en llamada porfa 👍,wants_call,pos-llamada_trio
+tio en llamada,wants_call,pos-llamada_trio
+buscamos uno para trio en llamada ya 👍,wants_call,pos-llamada_trio
+buscamos uno para trio en llamada porfa 🔥,wants_call,pos-llamada_trio
+buscamos uno para trio en llamada porfa 🎮,wants_call,pos-llamada_trio
+buscamos uno para trio en llamdaa,wants_call,pos-llamada_trio
+donde hago llamada 🔥,wants_call,pos-donde_llamada
+donde hago llamada 💬,wants_call,pos-donde_llamada
+donde hago lamada,wants_call,pos-donde_llamada
+donde creo llamada 😴,wants_call,pos-donde_llamada
+donde creo llamada 💬,wants_call,pos-donde_llamada
+donde creo llamada 🎮,wants_call,pos-donde_llamada
+donde creo llamda,wants_call,pos-donde_llamada
+como hago llamada va,wants_call,pos-donde_llamada
+como hago llamada ahora 😴,wants_call,pos-donde_llamada
+como hago llamada ahora 🔊,wants_call,pos-donde_llamada
+como hago lamada,wants_call,pos-donde_llamada
+donde esta la llamada 🔥,wants_call,pos-donde_llamada
+donde esta la llamada 🎉,wants_call,pos-donde_llamada
+donde esta la llamada 💬,wants_call,pos-donde_llamada
+donde esta la llamda,wants_call,pos-donde_llamada
+donde entro a llamada ahora 🎮,wants_call,pos-donde_llamada
+donde entro a llamada 🎉,wants_call,pos-donde_llamada
+donde entro a llamada ya 👍,wants_call,pos-donde_llamada
+donde entro a lamada,wants_call,pos-donde_llamada
+metete a la llamada ya 🎮,wants_call,pos-metete_llamada
+metete a la llamada? 🔊,wants_call,pos-metete_llamada
+metete a la llamada 🎉,wants_call,pos-metete_llamada
+metete a la llamda,wants_call,pos-metete_llamada
+metete a llamada? 👍,wants_call,pos-metete_llamada
+metete a llamada ya 🔥,wants_call,pos-metete_llamada
+metete a llamada ahora,wants_call,pos-metete_llamada
+metete a lamada,wants_call,pos-metete_llamada
+entra a la llamada porfa 😅,wants_call,pos-metete_llamada
+entra a la llamada? 👍,wants_call,pos-metete_llamada
+entra a la llamada,wants_call,pos-metete_llamada
+entra a la llamda,wants_call,pos-metete_llamada
+unete a la llamada 🎧,wants_call,pos-metete_llamada
+unete a la llamada?,wants_call,pos-metete_llamada
+unete a la llamada va,wants_call,pos-metete_llamada
+unete a la llamda,wants_call,pos-metete_llamada
+ven a la llamada va 💬,wants_call,pos-metete_llamada
+ven a la llamada va 😴,wants_call,pos-metete_llamada
+ven a la llamada va 🎧,wants_call,pos-metete_llamada
+ven a la llamda,wants_call,pos-metete_llamada
+quiero llamada porfa 👍,wants_call,pos-quiero_llamada
+quiero llamada porfa 🔥,wants_call,pos-quiero_llamada
+quiero llamada ahora 🔊,wants_call,pos-quiero_llamada
+quiero lamada,wants_call,pos-quiero_llamada
+quiero jugar en llamada 🎉,wants_call,pos-quiero_llamada
+quiero jugar en llamada 💬,wants_call,pos-quiero_llamada
+quiero jugar en llamada 🎧,wants_call,pos-quiero_llamada
+quiero juggar en llamada,wants_call,pos-quiero_llamada
+quiero entrar a llamada va 🎧,wants_call,pos-quiero_llamada
+quiero entrar a llamada 😅,wants_call,pos-quiero_llamada
+quiero entrar a llamada va 🎮,wants_call,pos-quiero_llamada
+quiero entrar a lamada,wants_call,pos-quiero_llamada
+quiero hacer llamada va,wants_call,pos-quiero_llamada
+quiero hacer llamada ya,wants_call,pos-quiero_llamada
+quiero hacer llamada? 👍,wants_call,pos-quiero_llamada
+quiero hacer lamada,wants_call,pos-quiero_llamada
+quiero llamada para jugar porfa,wants_call,pos-quiero_llamada
+quiero llamada para jugar 👍,wants_call,pos-quiero_llamada
+quiero llamada para jugar ahora 🎮,wants_call,pos-quiero_llamada
+quiero llamda para jugar,wants_call,pos-quiero_llamada
+hay llamada?,wants_call,pos-hay_llamada
+hay llamada 🎮,wants_call,pos-hay_llamada
+hay llamada? 😴,wants_call,pos-hay_llamada
+hay llamdaa,wants_call,pos-hay_llamada
+hay llamada para ranked va 🎮,wants_call,pos-hay_llamada
+hay llamada para ranked? 🔥,wants_call,pos-hay_llamada
+hay llamada para ranked porfa 😴,wants_call,pos-hay_llamada
+hay lamada para ranked,wants_call,pos-hay_llamada
+hay voz?,wants_call,pos-hay_llamada
+hay voz,wants_call,pos-hay_llamada
+hay vooz,wants_call,pos-hay_llamada
+hay micro 🔥,wants_call,pos-hay_llamada
+hay micro 😴,wants_call,pos-hay_llamada
+hay micro va 😴,wants_call,pos-hay_llamada
+hay miicro,wants_call,pos-hay_llamada
+hay llamada ya ya 👍,wants_call,pos-hay_llamada
+hay llamada ya va 💬,wants_call,pos-hay_llamada
+hay llamada ya porfa 🎧,wants_call,pos-hay_llamada
+hay llamda ya,wants_call,pos-hay_llamada
+alguien para hablar? 🎮,wants_call,pos-hablar
+alguien para hablar va 🎉,wants_call,pos-hablar
+alguien para hablar ahora 😴,wants_call,pos-hablar
+alguieen para hablar,wants_call,pos-hablar
+alguien para hablar un rato?,wants_call,pos-hablar
+alguien para hablar un rato va,wants_call,pos-hablar
+alguien para hablar un rato,wants_call,pos-hablar
+quien para hablar por voz,wants_call,pos-hablar
+quien para hablar por voz 😴,wants_call,pos-hablar
+quien para hablar por voz va 💬,wants_call,pos-hablar
+quien para hablar por vos,wants_call,pos-hablar
+alguien para charlar por voz ahora 🎧,wants_call,pos-hablar
+alguien para charlar por voz 🔥,wants_call,pos-hablar
+alguien para charlar por voz,wants_call,pos-hablar
+alguien para charlar por vooz,wants_call,pos-hablar
+hablamos por voz 🎧,wants_call,pos-hablar
+hablamos por voz? 🔊,wants_call,pos-hablar
+hablamos por voz porfa 🔊,wants_call,pos-hablar
+hablamos por vos,wants_call,pos-hablar
+llamada de discord? 🎮,wants_call,pos-discord_call
+llamada de discord?,wants_call,pos-discord_call
+llamada de discord 🔊,wants_call,pos-discord_call
+llamda de discord,wants_call,pos-discord_call
+discord llamada ya 🎧,wants_call,pos-discord_call
+discord llamada porfa 😴,wants_call,pos-discord_call
+discord llamada 🎮,wants_call,pos-discord_call
+discord llamda,wants_call,pos-discord_call
+vamos a llamada de discord?,wants_call,pos-discord_call
+vamos a llamada de discord 💬,wants_call,pos-discord_call
+vamos a llamada de discord porfa,wants_call,pos-discord_call
+vamos a llamda de discord,wants_call,pos-discord_call
+hacemos llamada en discord? 🎧,wants_call,pos-discord_call
+hacemos llamada en discord ahora 🎮,wants_call,pos-discord_call
+hacemos llamada en discord 😅,wants_call,pos-discord_call
+hacemos llamdaa en discord,wants_call,pos-discord_call
+entramos a llamada de discord ahora 😅,wants_call,pos-discord_call
+entramos a llamada de discord ya 🔊,wants_call,pos-discord_call
+entramos a llamada de discord ahora 🔥,wants_call,pos-discord_call
+entramos a lamada de discord,wants_call,pos-discord_call
+team con llamada ahora 😅,wants_call,pos-team_call
+team con llamada ahora,wants_call,pos-team_call
+team con llamada 🎉,wants_call,pos-team_call
+team con llamdaa,wants_call,pos-team_call
+equipo con micro ahora 👍,wants_call,pos-team_call
+equipo con micro 👍,wants_call,pos-team_call
+equipo con micro va 👍,wants_call,pos-team_call
+eqipo con micro,wants_call,pos-team_call
+equipo con voz,wants_call,pos-team_call
+equipo con voz ahora 🔊,wants_call,pos-team_call
+equpo con voz,wants_call,pos-team_call
+buscamos team con llamada va 🔥,wants_call,pos-team_call
+buscamos team con llamada porfa,wants_call,pos-team_call
+buscamos team con llamada ahora,wants_call,pos-team_call
+buscamos team con lamada,wants_call,pos-team_call
+team con vc?,wants_call,pos-team_call
+team con vc ya,wants_call,pos-team_call
+team con vc ahora 👍,wants_call,pos-team_call
+alguien con micro ahora porfa,wants_call,pos-con_micro_ahora
+alguien con micro ahora ahora 👍,wants_call,pos-con_micro_ahora
+alguien con micro ahora 🎉,wants_call,pos-con_micro_ahora
+alguien con microo ahora,wants_call,pos-con_micro_ahora
+alguien con micro ya va,wants_call,pos-con_micro_ahora
+alguien con micro ya va 🎧,wants_call,pos-con_micro_ahora
+alguien con micro ya 🎉,wants_call,pos-con_micro_ahora
+alguien con micro ya,wants_call,pos-con_micro_ahora
+micro ahora ahora 😴,wants_call,pos-con_micro_ahora
+micro ahora ya 🔥,wants_call,pos-con_micro_ahora
+micro ahora va 💬,wants_call,pos-con_micro_ahora
+microo ahora,wants_call,pos-con_micro_ahora
+quien con micro ya ahora 🎧,wants_call,pos-con_micro_ahora
+quien con micro ya va,wants_call,pos-con_micro_ahora
+quien con micro ya porfa 😴,wants_call,pos-con_micro_ahora
+quien con mciro ya,wants_call,pos-con_micro_ahora
+alguien para llamada ya porfa,wants_call,pos-con_micro_ahora
+alguien para llamada ya? 🎧,wants_call,pos-con_micro_ahora
+alguien para llamada ya ahora 🎉,wants_call,pos-con_micro_ahora
+alguien para llamdaa ya,wants_call,pos-con_micro_ahora
+full voz porfa,wants_call,pos-full_voz
+full voz 🔥,wants_call,pos-full_voz
+full vos,wants_call,pos-full_voz
+vamos full voz ahora 🎮,wants_call,pos-full_voz
+vamos full voz ahora 🔥,wants_call,pos-full_voz
+vamos full voz? 🎉,wants_call,pos-full_voz
+vamos full vooz,wants_call,pos-full_voz
+jugamos full voz ya 🔥,wants_call,pos-full_voz
+jugamos full voz va,wants_call,pos-full_voz
+jugamos full voz porfa 🎮,wants_call,pos-full_voz
+jugamos full vos,wants_call,pos-full_voz
+full llamada ya,wants_call,pos-full_voz
+full llamada? 🔥,wants_call,pos-full_voz
+full llamada 👍,wants_call,pos-full_voz
+full lamada,wants_call,pos-full_voz
+entramos full voz ya 🎮,wants_call,pos-full_voz
+entramos full voz,wants_call,pos-full_voz
+entramos full voz porfa,wants_call,pos-full_voz
+entramos full vooz,wants_call,pos-full_voz
+llamada para amistoso?,wants_call,pos-llamada_amistoso
+llamada para amistoso porfa 😴,wants_call,pos-llamada_amistoso
+llamada para amistoso porfa 🎧,wants_call,pos-llamada_amistoso
+llamdaa para amistoso,wants_call,pos-llamada_amistoso
+amistoso con llamada? 🎮,wants_call,pos-llamada_amistoso
+amistoso con llamada ya 🔥,wants_call,pos-llamada_amistoso
+amistoso con llamada ya,wants_call,pos-llamada_amistoso
+amistoso con llamda,wants_call,pos-llamada_amistoso
+jugamos amistoso en llamada ya 😴,wants_call,pos-llamada_amistoso
+jugamos amistoso en llamada ya 💬,wants_call,pos-llamada_amistoso
+jugamos amistoso en llamada? 🎉,wants_call,pos-llamada_amistoso
+jugamos amistoso en lamada,wants_call,pos-llamada_amistoso
+amistoso con voz? 💬,wants_call,pos-llamada_amistoso
+amistoso con voz?,wants_call,pos-llamada_amistoso
+amistoso con voz va 🔊,wants_call,pos-llamada_amistoso
+amistoso con vooz,wants_call,pos-llamada_amistoso
+alguien para amistoso con micro va 🔊,wants_call,pos-llamada_amistoso
+alguien para amistoso con micro va 💬,wants_call,pos-llamada_amistoso
+alguien para amistoso con micro 🎮,wants_call,pos-llamada_amistoso
+laguien para amistoso con micro,wants_call,pos-llamada_amistoso
+llamada para zona restringida? 🎧,wants_call,pos-llamada_zona
+llamada para zona restringida?,wants_call,pos-llamada_zona
+llamada para zona restringida ya 💬,wants_call,pos-llamada_zona
+lamada para zona restringida,wants_call,pos-llamada_zona
+zona restringida con llamada ya 🎧,wants_call,pos-llamada_zona
+zona restringida con llamada va,wants_call,pos-llamada_zona
+zona restringida con llamada?,wants_call,pos-llamada_zona
+zona restringida con llamdaa,wants_call,pos-llamada_zona
+jugamos zona en llamada? 😴,wants_call,pos-llamada_zona
+jugamos zona en llamada 🎮,wants_call,pos-llamada_zona
+jugamos zona en llamada? 💬,wants_call,pos-llamada_zona
+jugamos zona en llamda,wants_call,pos-llamada_zona
+alguien para zona con voz va 🔊,wants_call,pos-llamada_zona
+alguien para zona con voz va 💬,wants_call,pos-llamada_zona
+alguien para zona con voz 😴,wants_call,pos-llamada_zona
+alguien para zona con vos,wants_call,pos-llamada_zona
+podemos usar llamada ahora,wants_call,pos-usar_llamada
+podemos usar llamada 🎉,wants_call,pos-usar_llamada
+podemos usar llamada ya 🔥,wants_call,pos-usar_llamada
+podemos usar llamdaa,wants_call,pos-usar_llamada
+se puede usar llamada va 🎧,wants_call,pos-usar_llamada
+se puede usar llamada ya,wants_call,pos-usar_llamada
+se puede usar llamada porfa,wants_call,pos-usar_llamada
+se puede usar lamada,wants_call,pos-usar_llamada
+usamos llamada ya 🔊,wants_call,pos-usar_llamada
+usamos llamada? 🎧,wants_call,pos-usar_llamada
+usamos llamada? 🎉,wants_call,pos-usar_llamada
+usamos lamada,wants_call,pos-usar_llamada
+podemos llamar ahora 🎮,wants_call,pos-usar_llamada
+podemos llamar? 🔥,wants_call,pos-usar_llamada
+podemos llamar porfa 😴,wants_call,pos-usar_llamada
+se puede llamar ya,wants_call,pos-usar_llamada
+se puede llamar 😴,wants_call,pos-usar_llamada
+se puede llamar,wants_call,pos-usar_llamada
+quiero hablar por voz 👍,wants_call,pos-quiero_hablar
+quiero hablar por voz va 🔥,wants_call,pos-quiero_hablar
+quiero hablar por voz porfa 🎮,wants_call,pos-quiero_hablar
+quiero hablar por vooz,wants_call,pos-quiero_hablar
+quiero hablar contigo va 🔥,wants_call,pos-quiero_hablar
+quiero hablar contigo ya,wants_call,pos-quiero_hablar
+quiero hablar contigo porfa 🎮,wants_call,pos-quiero_hablar
+quiero habblar contigo,wants_call,pos-quiero_hablar
+quiero hablar en llamada 🔊,wants_call,pos-quiero_hablar
+quiero hablar en llamada porfa,wants_call,pos-quiero_hablar
+quiero hablar en llamada? 🎮,wants_call,pos-quiero_hablar
+quiero hablar en lamada,wants_call,pos-quiero_hablar
+quiero hablar mientras juego va 😅,wants_call,pos-quiero_hablar
+quiero hablar mientras juego,wants_call,pos-quiero_hablar
+quiero hablar mientras juego ahora 💬,wants_call,pos-quiero_hablar
+quiero hablar por discord ahora 👍,wants_call,pos-quiero_hablar
+quiero hablar por discord 💬,wants_call,pos-quiero_hablar
+quiero hablar por discord? 🔊,wants_call,pos-quiero_hablar
+quiero hablar por discord,wants_call,pos-quiero_hablar
+no tengo micro? 😅,not_wants_call,neg-no_micro
+no tengo micro?,not_wants_call,neg-no_micro
+no tengo micro ahora 👍,not_wants_call,neg-no_micro
+no tengo mciro,not_wants_call,neg-no_micro
+no tengo micro lo siento? 🎮,not_wants_call,neg-no_micro
+no tengo micro lo siento ya 💬,not_wants_call,neg-no_micro
+no tengo micro lo siento ahora 🔥,not_wants_call,neg-no_micro
+no tengo microo lo siento,not_wants_call,neg-no_micro
+estoy sin micro va,not_wants_call,neg-no_micro
+estoy sin micro,not_wants_call,neg-no_micro
+estoy sin micro ya 🎉,not_wants_call,neg-no_micro
+estoy sin miicro,not_wants_call,neg-no_micro
+no tengo micro ahora ya,not_wants_call,neg-no_micro
+no tengo micro ahora 💬,not_wants_call,neg-no_micro
+no tengo micro ahora va 👍,not_wants_call,neg-no_micro
+no tengo microo ahora,not_wants_call,neg-no_micro
+sin micro para jugar,not_wants_call,neg-no_micro
+sin micro para jugar 👍,not_wants_call,neg-no_micro
+sin miicro para jugar,not_wants_call,neg-no_micro
+no tengo micro ni nada ahora 😴,not_wants_call,neg-no_micro
+no tengo micro ni nada va 🔥,not_wants_call,neg-no_micro
+no tengo micro ni nada 👍,not_wants_call,neg-no_micro
+no tengo mciro ni nada,not_wants_call,neg-no_micro
+sin voz va,not_wants_call,neg-no_voz
+sin voz 😅,not_wants_call,neg-no_voz
+sin voz 😴,not_wants_call,neg-no_voz
+sin vos,not_wants_call,neg-no_voz
+no puedo hablar ahora 🎧,not_wants_call,neg-no_voz
+no puedo hablar porfa 😴,not_wants_call,neg-no_voz
+no puedo hablar ya 🎉,not_wants_call,neg-no_voz
+no puedo habblar,not_wants_call,neg-no_voz
+no puedo hablar ahora porfa 😅,not_wants_call,neg-no_voz
+no puedo hablar ahora 💬,not_wants_call,neg-no_voz
+no puedo habblar ahora,not_wants_call,neg-no_voz
+no tengo voz va 😅,not_wants_call,neg-no_voz
+no tengo voz,not_wants_call,neg-no_voz
+no tengo voz porfa 🎧,not_wants_call,neg-no_voz
+no tengo vooz,not_wants_call,neg-no_voz
+no puedo usar voz? 😴,not_wants_call,neg-no_voz
+no puedo usar voz va 🎮,not_wants_call,neg-no_voz
+no puedo usar voz ya 👍,not_wants_call,neg-no_voz
+no puedo usar vos,not_wants_call,neg-no_voz
+no quiero llamada 💬,not_wants_call,neg-no_llamada
+no quiero llamada ahora 😴,not_wants_call,neg-no_llamada
+no quiero llamada?,not_wants_call,neg-no_llamada
+no quiero llamda,not_wants_call,neg-no_llamada
+no quiero llamada gracias ya 😴,not_wants_call,neg-no_llamada
+no quiero llamada gracias ahora 💬,not_wants_call,neg-no_llamada
+no quiero llamada gracias 🎧,not_wants_call,neg-no_llamada
+no quiero llamdaa gracias,not_wants_call,neg-no_llamada
+sin llamada ya 🔊,not_wants_call,neg-no_llamada
+sin llamada 🔥,not_wants_call,neg-no_llamada
+sin llamada 🎉,not_wants_call,neg-no_llamada
+sin llamdaa,not_wants_call,neg-no_llamada
+no llamada ya 🔊,not_wants_call,neg-no_llamada
+no llamada ahora 💬,not_wants_call,neg-no_llamada
+no llamada,not_wants_call,neg-no_llamada
+no llamdaa,not_wants_call,neg-no_llamada
+prefiero sin llamada va 👍,not_wants_call,neg-no_llamada
+prefiero sin llamada 🎮,not_wants_call,neg-no_llamada
+prefiero sin llamada ya 🎮,not_wants_call,neg-no_llamada
+prefiero sin llamda,not_wants_call,neg-no_llamada
+no puedo en llamada 🔥,not_wants_call,neg-no_puedo_llamada
+no puedo en llamada 🎧,not_wants_call,neg-no_puedo_llamada
+no puedo en llamada va 🎧,not_wants_call,neg-no_puedo_llamada
+no puedo en llamdaa,not_wants_call,neg-no_puedo_llamada
+no puedo entrar a llamada ya 😅,not_wants_call,neg-no_puedo_llamada
+no puedo entrar a llamada 🎮,not_wants_call,neg-no_puedo_llamada
+no puedo entrar a llamada ya 💬,not_wants_call,neg-no_puedo_llamada
+no puedo entrar a llamdaa,not_wants_call,neg-no_puedo_llamada
+no puedo usar llamada 💬,not_wants_call,neg-no_puedo_llamada
+no puedo usar llamada 🎮,not_wants_call,neg-no_puedo_llamada
+no puedo usar llamada 😅,not_wants_call,neg-no_puedo_llamada
+no puedo usar lamada,not_wants_call,neg-no_puedo_llamada
+hoy no puedo llamada 🎉,not_wants_call,neg-no_puedo_llamada
+hoy no puedo llamada,not_wants_call,neg-no_puedo_llamada
+hoy no puedo llamada ya 🔥,not_wants_call,neg-no_puedo_llamada
+hoy no puedo llamdaa,not_wants_call,neg-no_puedo_llamada
+no puedo llamada,not_wants_call,neg-no_puedo_llamada
+no puedo llamada 🔊,not_wants_call,neg-no_puedo_llamada
+no puedo llamda,not_wants_call,neg-no_puedo_llamada
+prefiero sin voz? 😴,not_wants_call,neg-prefiero_sin
+prefiero sin voz ahora 💬,not_wants_call,neg-prefiero_sin
+prefiero sin voz va 🔊,not_wants_call,neg-prefiero_sin
+prefiero sin vooz,not_wants_call,neg-prefiero_sin
+prefiero sin micro,not_wants_call,neg-prefiero_sin
+prefiero sin micro?,not_wants_call,neg-prefiero_sin
+prefiero sin microo,not_wants_call,neg-prefiero_sin
+prefiero jugar sin llamada 👍,not_wants_call,neg-prefiero_sin
+prefiero jugar sin llamada va 🎮,not_wants_call,neg-prefiero_sin
+prefiero jugar sin llamada ya 🔊,not_wants_call,neg-prefiero_sin
+prefiero jugar sin lamada,not_wants_call,neg-prefiero_sin
+mejor sin voz,not_wants_call,neg-prefiero_sin
+mejor sin voz ahora 🔥,not_wants_call,neg-prefiero_sin
+mejor sin voz 🔊,not_wants_call,neg-prefiero_sin
+mejor sin vos,not_wants_call,neg-prefiero_sin
+mejor sin llamada? 🔊,not_wants_call,neg-prefiero_sin
+mejor sin llamada ahora 🔥,not_wants_call,neg-prefiero_sin
+mejor sin llamada 😴,not_wants_call,neg-prefiero_sin
+mejor sin llamda,not_wants_call,neg-prefiero_sin
+no me gusta hablar va 😴,not_wants_call,neg-no_me_gusta
+no me gusta hablar va 💬,not_wants_call,neg-no_me_gusta
+no me gusta hablar 💬,not_wants_call,neg-no_me_gusta
+no me gusta hablar,not_wants_call,neg-no_me_gusta
+no me gusta la voz,not_wants_call,neg-no_me_gusta
+no me gusta la voz? 🎮,not_wants_call,neg-no_me_gusta
+no me gusta la voz ahora,not_wants_call,neg-no_me_gusta
+no me gusta la vooz,not_wants_call,neg-no_me_gusta
+no me gusta llamada? 🔊,not_wants_call,neg-no_me_gusta
+no me gusta llamada porfa,not_wants_call,neg-no_me_gusta
+no me gusta llamada? 🎉,not_wants_call,neg-no_me_gusta
+no me gusta lamada,not_wants_call,neg-no_me_gusta
+no me gusta hablar por voz?,not_wants_call,neg-no_me_gusta
+no me gusta hablar por voz ahora 😅,not_wants_call,neg-no_me_gusta
+no me gusta hablar por voz va 😴,not_wants_call,neg-no_me_gusta
+no me gusta habblar por voz,not_wants_call,neg-no_me_gusta
+odio las llamadas va 🎮,not_wants_call,neg-no_me_gusta
+odio las llamadas 🔥,not_wants_call,neg-no_me_gusta
+odio las llamadas ahora 🔥,not_wants_call,neg-no_me_gusta
+busco equipo va 💬,not_wants_call,neg-busco_equipo
+busco equipo va 🎧,not_wants_call,neg-busco_equipo
+busco equipo ya 🔥,not_wants_call,neg-busco_equipo
+busco equpo,not_wants_call,neg-busco_equipo
+busco duo,not_wants_call,neg-busco_equipo
+busco duo va 🎉,not_wants_call,neg-busco_equipo
+busco duo? 🎉,not_wants_call,neg-busco_equipo
+busco duoo,not_wants_call,neg-busco_equipo
+busco trio? 🔊,not_wants_call,neg-busco_equipo
+busco trio ya 🔊,not_wants_call,neg-busco_equipo
+busco trio va 😅,not_wants_call,neg-busco_equipo
+busco triio,not_wants_call,neg-busco_equipo
+alguien para jugar ya,not_wants_call,neg-busco_equipo
+alguien para jugar 💬,not_wants_call,neg-busco_equipo
+alguien para jugar 😴,not_wants_call,neg-busco_equipo
+alguieen para jugar,not_wants_call,neg-busco_equipo
+busco equipo para ranked porfa 👍,not_wants_call,neg-busco_equipo
+busco equipo para ranked?,not_wants_call,neg-busco_equipo
+busco equipo para ranked ya,not_wants_call,neg-busco_equipo
+busco equpo para ranked,not_wants_call,neg-busco_equipo
+alguien para jugar ranked porfa,not_wants_call,neg-jugar
+alguien para jugar ranked,not_wants_call,neg-jugar
+alguien para jugar ranked ya 🔥,not_wants_call,neg-jugar
+alguien para jugar rankeed,not_wants_call,neg-jugar
+jugamos ranked 🎮,not_wants_call,neg-jugar
+jugamos ranked 💬,not_wants_call,neg-jugar
+jugamos ranked ya 😅,not_wants_call,neg-jugar
+jugamos rankd,not_wants_call,neg-jugar
+alguien para partida va 🎧,not_wants_call,neg-jugar
+alguien para partida? 🎧,not_wants_call,neg-jugar
+alguien para partida porfa 🎧,not_wants_call,neg-jugar
+alguieen para partida,not_wants_call,neg-jugar
+quien juega ahora 🎧,not_wants_call,neg-jugar
+quien juega 🔥,not_wants_call,neg-jugar
+quien juega,not_wants_call,neg-jugar
+alguien para unas partidas 🎮,not_wants_call,neg-jugar
+alguien para unas partidas 🎧,not_wants_call,neg-jugar
+alguien para unas partidas porfa 🎮,not_wants_call,neg-jugar
+alguien para unas partidas,not_wants_call,neg-jugar
+que tal ya 🎧,not_wants_call,neg-charla
+que tal 👍,not_wants_call,neg-charla
+que tal porfa 🎮,not_wants_call,neg-charla
+buenas ahora,not_wants_call,neg-charla
+buenas ahora 🔥,not_wants_call,neg-charla
+buenas,not_wants_call,neg-charla
+hola 🔥,not_wants_call,neg-charla
+hola va 🎮,not_wants_call,neg-charla
+hola va 🔥,not_wants_call,neg-charla
+como estan?,not_wants_call,neg-charla
+como estan? 🎮,not_wants_call,neg-charla
+como estan,not_wants_call,neg-charla
+que hacen 😅,not_wants_call,neg-charla
+que hacen va 😅,not_wants_call,neg-charla
+que hacen,not_wants_call,neg-charla
+a que hora? 👍,not_wants_call,neg-preguntas
+a que hora va,not_wants_call,neg-preguntas
+a que hora ya 😅,not_wants_call,neg-preguntas
+como se juega? 😴,not_wants_call,neg-preguntas
+como se juega,not_wants_call,neg-preguntas
+como se juega ahora 😅,not_wants_call,neg-preguntas
+que modo ahora 😅,not_wants_call,neg-preguntas
+que modo? 🎮,not_wants_call,neg-preguntas
+que modo 🔊,not_wants_call,neg-preguntas
+cuando es?,not_wants_call,neg-preguntas
+cuando es 🎮,not_wants_call,neg-preguntas
+donde es porfa 🎉,not_wants_call,neg-preguntas
+donde es ahora 🎮,not_wants_call,neg-preguntas
+donde es va,not_wants_call,neg-preguntas
+torneo cuando va 🔊,not_wants_call,neg-torneo
+torneo cuando ya 😴,not_wants_call,neg-torneo
+torneo cuando?,not_wants_call,neg-torneo
+me apunto al torneo porfa 🎧,not_wants_call,neg-torneo
+me apunto al torneo 🎮,not_wants_call,neg-torneo
+me apunto al torneo 🔥,not_wants_call,neg-torneo
+hay torneo porfa 🔥,not_wants_call,neg-torneo
+hay torneo 💬,not_wants_call,neg-torneo
+reglas del torneo ahora 👍,not_wants_call,neg-torneo
+reglas del torneo 😴,not_wants_call,neg-torneo
+reglas del torneo porfa,not_wants_call,neg-torneo
+premios del torneo ahora,not_wants_call,neg-torneo
+premios del torneo ya 🎉,not_wants_call,neg-torneo
+premios del torneo? 💬,not_wants_call,neg-torneo
+ayer jugue ranked? 😴,not_wants_call,neg-pasado
+ayer jugue ranked? 💬,not_wants_call,neg-pasado
+ayer jugue ranked 🎧,not_wants_call,neg-pasado
+ayer jugue rankeed,not_wants_call,neg-pasado
+la ultima vez hablamos ya,not_wants_call,neg-pasado
+la ultima vez hablamos va 🔊,not_wants_call,neg-pasado
+la ultima vez hablamos ahora 🎮,not_wants_call,neg-pasado
+ya jugamos ayer ya 🎉,not_wants_call,neg-pasado
+ya jugamos ayer ya 🎮,not_wants_call,neg-pasado
+ya jugamos ayer 💬,not_wants_call,neg-pasado
+antes jugaba con micro 💬,not_wants_call,neg-pasado
+antes jugaba con micro,not_wants_call,neg-pasado
+antes jugaba con micro ya 😅,not_wants_call,neg-pasado
+antes jugaba con microo,not_wants_call,neg-pasado
+el otro dia hicimos llamada va,not_wants_call,neg-pasado
+el otro dia hicimos llamada,not_wants_call,neg-pasado
+el otro dia hicimos llamada 👍,not_wants_call,neg-pasado
+el otro dia hicimos llamdaa,not_wants_call,neg-pasado
+me compro un micro va 💬,not_wants_call,neg-micro_compra
+me compro un micro 😅,not_wants_call,neg-micro_compra
+me compro un micro porfa 🔊,not_wants_call,neg-micro_compra
+me compro un mciro,not_wants_call,neg-micro_compra
+voy a comprar micro? 🎧,not_wants_call,neg-micro_compra
+voy a comprar micro 👍,not_wants_call,neg-micro_compra
+voy a comprar micro,not_wants_call,neg-micro_compra
+voy a comprar microo,not_wants_call,neg-micro_compra
+mi micro esta roto ya 🎮,not_wants_call,neg-micro_compra
+mi micro esta roto?,not_wants_call,neg-micro_compra
+mi micro esta roto va,not_wants_call,neg-micro_compra
+mi microo esta roto,not_wants_call,neg-micro_compra
+se me rompio el micro 😅,not_wants_call,neg-micro_compra
+se me rompio el micro ahora 💬,not_wants_call,neg-micro_compra
+se me rompio el micro 🎉,not_wants_call,neg-micro_compra
+se me rompio el miicro,not_wants_call,neg-micro_compra
+no me funciona el micro va 🎮,not_wants_call,neg-micro_compra
+no me funciona el micro porfa 💬,not_wants_call,neg-micro_compra
+no me funciona el micro porfa 🎮,not_wants_call,neg-micro_compra
+no me funciona el mciro,not_wants_call,neg-micro_compra
+quiero comer porfa 🎮,not_wants_call,neg-otros
+quiero comer 💬,not_wants_call,neg-otros
+quiero comer porfa,not_wants_call,neg-otros
+me voy ya 🔊,not_wants_call,neg-otros
+me voy,not_wants_call,neg-otros
+me voy 🎉,not_wants_call,neg-otros
+tengo sueño va 🎮,not_wants_call,neg-otros
+tengo sueño 👍,not_wants_call,neg-otros
+tengo sueño va 😴,not_wants_call,neg-otros
+estoy cansado 😴,not_wants_call,neg-otros
+estoy cansado va 🔊,not_wants_call,neg-otros
+estoy cansado 💬,not_wants_call,neg-otros
+luego vuelvo porfa 🔥,not_wants_call,neg-otros
+luego vuelvo porfa 😴,not_wants_call,neg-otros
+luego vuelvo va 🎧,not_wants_call,neg-otros
+no tengo tiempo ahora 💬,not_wants_call,neg-sin_tiempo
+no tengo tiempo? 😅,not_wants_call,neg-sin_tiempo
+no tengo tiempo 💬,not_wants_call,neg-sin_tiempo
+ahora no ya 😴,not_wants_call,neg-sin_tiempo
+ahora no? 🔥,not_wants_call,neg-sin_tiempo
+ahora no porfa 🔥,not_wants_call,neg-sin_tiempo
+luego,not_wants_call,neg-sin_tiempo
+luego 😅,not_wants_call,neg-sin_tiempo
+luego ya 🔥,not_wants_call,neg-sin_tiempo
+en 5 minutos 🔥,not_wants_call,neg-sin_tiempo
+en 5 minutos va 😅,not_wants_call,neg-sin_tiempo
+en 5 minutos va 🔥,not_wants_call,neg-sin_tiempo
+estoy ocupado va,not_wants_call,neg-sin_tiempo
+estoy ocupado va 🔥,not_wants_call,neg-sin_tiempo
+estoy ocupado ya,not_wants_call,neg-sin_tiempo
+no tengo micro ni voz,not_wants_call,neg-no_uso
+no tengo micro ni voz? 💬,not_wants_call,neg-no_uso
+no tengo micro ni voz?,not_wants_call,neg-no_uso
+no tengo micro ni vos,not_wants_call,neg-no_uso
+no uso micro 😴,not_wants_call,neg-no_uso
+no uso micro,not_wants_call,neg-no_uso
+no uso micro ahora 🔊,not_wants_call,neg-no_uso
+no uso mciro,not_wants_call,neg-no_uso
+no uso voz va 👍,not_wants_call,neg-no_uso
+no uso voz ya 😴,not_wants_call,neg-no_uso
+no uso voz va,not_wants_call,neg-no_uso
+no uso vos,not_wants_call,neg-no_uso
+no hablo por voz porfa 🎉,not_wants_call,neg-no_uso
+no hablo por voz ahora,not_wants_call,neg-no_uso
+no hablo por voz,not_wants_call,neg-no_uso
+no hablo por vooz,not_wants_call,neg-no_uso
+nunca uso llamada va,not_wants_call,neg-no_uso
+nunca uso llamada ahora 🎉,not_wants_call,neg-no_uso
+nunca uso llamada,not_wants_call,neg-no_uso
+nunca uso llamdaa,not_wants_call,neg-no_uso
+me llama la atencion va 🎧,not_wants_call,neg-llama_otro
+me llama la atencion 🔊,not_wants_call,neg-llama_otro
+me llama la atencion porfa 🎧,not_wants_call,neg-llama_otro
+no me llama el torneo va 🔥,not_wants_call,neg-llama_otro
+no me llama el torneo 🎧,not_wants_call,neg-llama_otro
+no me llama el torneo porfa 🔥,not_wants_call,neg-llama_otro
+no me llama nada 😅,not_wants_call,neg-llama_otro
+no me llama nada? 😅,not_wants_call,neg-llama_otro
+no me llama nada porfa 🎮,not_wants_call,neg-llama_otro
+alguien? 🔊,not_wants_call,neg-alguien_pregunta
+alguien 🎮,not_wants_call,neg-alguien_pregunta
+alguien 💬,not_wants_call,neg-alguien_pregunta
+laguien,not_wants_call,neg-alguien_pregunta
+alguien juega? 😴,not_wants_call,neg-alguien_pregunta
+alguien juega? 💬,not_wants_call,neg-alguien_pregunta
+alguien juega 🎧,not_wants_call,neg-alguien_pregunta
+laguien juega,not_wants_call,neg-alguien_pregunta
+alguien conectado 😴,not_wants_call,neg-alguien_pregunta
+alguien conectado va 🔊,not_wants_call,neg-alguien_pregunta
+alguien conectado va 🔥,not_wants_call,neg-alguien_pregunta
+alguieen conectado,not_wants_call,neg-alguien_pregunta
+hay alguien porfa 😴,not_wants_call,neg-alguien_pregunta
+hay alguien va 💬,not_wants_call,neg-alguien_pregunta
+hay alguien ahora 🔊,not_wants_call,neg-alguien_pregunta
+hay alguieen,not_wants_call,neg-alguien_pregunta
+alguien para algo? 😅,not_wants_call,neg-alguien_pregunta
+alguien para algo 🔊,not_wants_call,neg-alguien_pregunta
+alguien para algo?,not_wants_call,neg-alguien_pregunta
+alguien para algo,not_wants_call,neg-alguien_pregunta
+alguien para otro juego 😅,not_wants_call,neg-otro_juego
+alguien para otro juego ahora,not_wants_call,neg-otro_juego
+alguien para otro juego? 👍,not_wants_call,neg-otro_juego
+alguieen para otro juego,not_wants_call,neg-otro_juego
+jugamos otra cosa ahora 😅,not_wants_call,neg-otro_juego
+jugamos otra cosa ahora 🔊,not_wants_call,neg-otro_juego
+jugamos otra cosa ahora,not_wants_call,neg-otro_juego
+club ahora,not_wants_call,neg-otro_juego
+club,not_wants_call,neg-otro_juego
+club? 😅,not_wants_call,neg-otro_juego
+clubes ahora 💬,not_wants_call,neg-otro_juego
+clubes ya 👍,not_wants_call,neg-otro_juego
+clubes?,not_wants_call,neg-otro_juego
+alianza 🔥,not_wants_call,neg-otro_juego
+alianza 😅,not_wants_call,neg-otro_juego
+alianza ahora,not_wants_call,neg-otro_juego
+gracias,not_wants_call,neg-gracias
+gracias 😅,not_wants_call,neg-gracias
+gracias? 🎧,not_wants_call,neg-gracias
+vale gracias 👍,not_wants_call,neg-gracias
+vale gracias? 👍,not_wants_call,neg-gracias
+vale gracias 💬,not_wants_call,neg-gracias
+ok porfa 🎧,not_wants_call,neg-gracias
+ok porfa,not_wants_call,neg-gracias
+ok 🔊,not_wants_call,neg-gracias
+genial porfa 🔥,not_wants_call,neg-gracias
+genial,not_wants_call,neg-gracias
+genial 🎮,not_wants_call,neg-gracias
+dale ahora,not_wants_call,neg-gracias
+dale ya,not_wants_call,neg-gracias
+dale 😴,not_wants_call,neg-gracias
+espera 😴,not_wants_call,neg-espera
+espera va 🎧,not_wants_call,neg-espera
+espera ya 🎧,not_wants_call,neg-espera
+ahora vengo,not_wants_call,neg-espera
+ahora vengo ahora 👍,not_wants_call,neg-espera
+ahora vengo? 😅,not_wants_call,neg-espera
+un momento ahora 😅,not_wants_call,neg-espera
+un momento ya 😅,not_wants_call,neg-espera
+un momento porfa 🎉,not_wants_call,neg-espera
+ya voy ya 🎮,not_wants_call,neg-espera
+ya voy,not_wants_call,neg-espera
+toy porfa,not_wants_call,neg-espera
+toy ya,not_wants_call,neg-espera
+toy,not_wants_call,neg-espera
+no quiero,not_wants_call,neg-no_quiero
+no quiero 😅,not_wants_call,neg-no_quiero
+no quiero porfa 😴,not_wants_call,neg-no_quiero
+paso,not_wants_call,neg-no_quiero
+paso ya 🎮,not_wants_call,neg-no_quiero
+paso porfa 😅,not_wants_call,neg-no_quiero
+no gracias ahora 👍,not_wants_call,neg-no_quiero
+no gracias ahora 😴,not_wants_call,neg-no_quiero
+no gracias ya 😅,not_wants_call,neg-no_quiero
+mejor no 👍,not_wants_call,neg-no_quiero
+mejor no?,not_wants_call,neg-no_quiero
+mejor no? 😴,not_wants_call,neg-no_quiero
+no por ahora 🎉,not_wants_call,neg-no_quiero
+no por ahora va 🔥,not_wants_call,neg-no_quiero
+no por ahora ahora 👍,not_wants_call,neg-no_quiero

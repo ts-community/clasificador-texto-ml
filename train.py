@@ -48,7 +48,7 @@ LR_C = 10.0
 STOP_WORDS = ["en", "al", "por", "aqui", "aca"]
 # Precisión objetivo de la clase positiva por módulo (más alto = más estricto: menos
 # falsos positivos a cambio de algo de recall). Sobreescribible con --min-precision.
-MODULE_MIN_PRECISION = {"participation": 0.96, "team_search": 0.93}
+MODULE_MIN_PRECISION = {"participation": 0.96, "team_search": 0.93, "voice_call": 0.96}
 DEFAULT_MIN_PRECISION = 0.95
 
 _CODES = {"bold": "1", "dim": "2", "red": "31", "green": "32", "yellow": "33",
